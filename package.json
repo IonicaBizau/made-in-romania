@@ -28,7 +28,6 @@
     "scripts/",
     "resources/",
     "menu/",
-    "data/",
     "cli.js",
     "index.js",
     "index.d.ts",
