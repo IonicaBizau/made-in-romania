@@ -1,0 +1,2274 @@
+{
+    "organizations": [
+        "avo-hq",
+        "nlp-unibuc"
+    ],
+    "languages": [
+        {
+            "name": "JavaScript",
+            "projects": [
+                {
+                    "repo": "mishoo/UglifyJS2",
+                    "description": "JavaScript parser / mangler / compressor / beautifier toolkit",
+                    "homepage": "http://lisperator.net/uglifyjs/"
+                },
+                {
+                    "repo": "IonicaBizau/git-stats",
+                    "description": ":four_leaf_clover: Local git statistics including GitHub-like contributions calendars."
+                },
+                {
+                    "repo": "IonicaBizau/scrape-it",
+                    "description": ":crystal_ball: A Node.js scraper for humans.",
+                    "homepage": "http://ionicabizau.net/blog/30-how-to-write-a-web-scraper-in-node-js"
+                },
+                {
+                    "repo": "Aluxian/Facebook-Messenger-Desktop",
+                    "description": "Bring messenger.com to your OS X, Windows or Linux desktop.",
+                    "homepage": "https://messengerfordesktop.com/"
+                },
+                {
+                    "repo": "skidding/cosmos",
+                    "description": "DX tool for designing truly encapsulated React components.",
+                    "homepage": "https://www.youtube.com/watch?v=t9V2oKK83Kg"
+                },
+                {
+                    "repo": "victorstanciu/dbv",
+                    "description": "Database version control, made easy!",
+                    "homepage": "http://dbv.vizuina.com"
+                },
+                {
+                    "repo": "skidding/dragdealer",
+                    "description": "Drag-based JavaScript component, embracing endless UI solutions",
+                    "homepage": "http://skidding.github.io/dragdealer"
+                },
+                {
+                    "repo": "flaviusmatis/simplePagination.js",
+                    "description": "A simple jQuery pagination plugin."
+                },
+                {
+                    "repo": "cthackers/adm-zip",
+                    "description": "A Javascript implementation of zip for nodejs. Allows user to create or extract zip files both in memory or to/from disk"
+                },
+                {
+                    "repo": "alessioalex/ClientManager",
+                    "description": "Sample application built with Backbone, RequireJS and Twitter Bootstrap on the client and Node.js (Express.js, Mongoose) on the server."
+                },
+                {
+                    "repo": "ghinda/jotted",
+                    "description": "Environment for showcasing HTML, CSS and JavaScript, with editable source.",
+                    "homepage": "https://ghinda.net/jotted/"
+                },
+                {
+                    "repo": "IonicaBizau/image-to-ascii",
+                    "description": ":floppy_disk: A Node.js module that converts images to ASCII art.",
+                    "homepage": "http://ionicabizau.net/blog/16"
+                },
+                {
+                    "repo": "IonicaBizau/medium-editor-markdown",
+                    "description": ":pencil: A Medium Editor extension to add markdown support.",
+                    "homepage": "http://ionicabizau.github.io/medium-editor-markdown/"
+                },
+                {
+                    "repo": "IonicaBizau/cli-github",
+                    "description": ":smile_cat: A fancy GitHub client for command line.",
+                    "homepage": "http://ionicabizau.net/blog/15"
+                },
+                {
+                    "repo": "stefangabos/Zebra_Datepicker",
+                    "description": "A super-lightweight, highly configurable, cross-browser date picker jQuery plugin.",
+                    "homepage": "http://stefangabos.ro/jquery/zebra-datepicker/"
+                },
+                {
+                    "repo": "piatra/kreator.js",
+                    "description": "slide tool interface for reveal.js"
+                },
+                {
+                    "repo": "Aluxian/electron-superkit",
+                    "description": ":zap: An Electron starter kit with super powers. :zap:"
+                },
+                {
+                    "repo": "IonicaBizau/youtube-api",
+                    "description": ":video_camera: A Node.JS module, which provides an object oriented wrapper for the YouTube v3 API."
+                },
+                {
+                    "repo": "IonicaBizau/github-stats",
+                    "description": ":chart_with_upwards_trend: Visualize stats about GitHub users and projects in your terminal."
+                },
+                {
+                    "repo": "icflorescu/iisexpress-proxy",
+                    "description": "A simple local proxy for accessing IIS Express from remote machines."
+                },
+                {
+                    "repo": "IonicaBizau/ghcal",
+                    "description": ":calendar: See the GitHub contributions calendar of a user in the command line."
+                },
+                {
+                    "repo": "IonicaBizau/web-term",
+                    "description": ":tv: A fullscreen terminal in your browser."
+                },
+                {
+                    "repo": "flaviusmatis/easyModal.js",
+                    "description": "A minimal jQuery modal that works with your CSS."
+                },
+                {
+                    "repo": "skidding/flatris",
+                    "description": "Flatris is demo app for Cosmos, built using React components.",
+                    "homepage": "http://skidding.github.io/flatris"
+                },
+                {
+                    "repo": "ghinda/acornmediaplayer",
+                    "description": "Accessible and easily customizable HTML 5 media player, as a jQuery plugin.",
+                    "homepage": "http://ghinda.net/acornmediaplayer"
+                },
+                {
+                    "repo": "IonicaBizau/electronify",
+                    "description": ":construction_worker: The simplest way to build Electron apps."
+                },
+                {
+                    "repo": "Aluxian/nwjs-starter",
+                    "description": ":zap: NW.js starter project powered by Gulp. :zap:"
+                },
+                {
+                    "repo": "ghinda/angular-meditor",
+                    "description": "Simple floating text editor for Angular, inspired by Medium.",
+                    "homepage": "http://ghinda.net/angular-meditor"
+                },
+                {
+                    "repo": "skidding/aufond",
+                    "description": "A résumé for the modern age",
+                    "homepage": "http://aufond.me"
+                },
+                {
+                    "repo": "skidding/react-component-playground",
+                    "description": "Minimal frame for loading and testing React components in isolation."
+                },
+                {
+                    "repo": "stefangabos/Zebra_Dialog",
+                    "description": "A small, compact, and highly configurable jQuery plugin for creating modal dialog boxes, meant to replace native Java Script “alert” and “confirmation” dialog boxes.",
+                    "homepage": "http://stefangabos.ro/jquery/zebra-dialog/"
+                },
+                {
+                    "repo": "IonicaBizau/github-calendar",
+                    "description": ":bar_chart: Embed your GitHub calendar everywhere.",
+                    "homepage": "https://ionicabizau.github.io/github-calendar/example/"
+                },
+                {
+                    "repo": "skidding/react-component-tree",
+                    "description": "Serialize and reproduce the state of an entire tree of React components."
+                },
+                {
+                    "repo": "mihaisucan/PaintWeb",
+                    "description": "Online painting application",
+                    "homepage": "http://code.google.com/p/paintweb"
+                },
+                {
+                    "repo": "IonicaBizau/json2md",
+                    "description": ":pushpin: A JSON to Markdown converter.",
+                    "homepage": "http://ionicabizau.net/blog/27-how-to-convert-json-to-markdown-using-json2md"
+                },
+                {
+                    "repo": "IonicaBizau/github-labeller",
+                    "description": ":rabbit2: Automagically create issue labels in your GitHub projects."
+                },
+                {
+                    "repo": "IonicaBizau/git-stats-importer",
+                    "description": ":chart_with_upwards_trend: Imports your commits from a repository into git-stats history."
+                },
+                {
+                    "repo": "alessioalex/airpair-nodejs-mistakes",
+                    "description": "Top 10 Mistakes Node.js Developers Make - Airpair article (sample code)",
+                    "homepage": "https://www.airpair.com/node.js/posts/top-10-mistakes-node-developers-make"
+                },
+                {
+                    "repo": "serbanghita/formToObject.js",
+                    "description": "Plain JavaScript method to convert a HTML form (fields and values) to JavaScript (multidimensional) object."
+                },
+                {
+                    "repo": "danburzo/every-street",
+                    "description": "Drawing every street in Romania using OpenStreetMap data, Node.js and SVG",
+                    "homepage": "http://danburzo.ro/every-street"
+                },
+                {
+                    "repo": "IonicaBizau/repository-downloader",
+                    "description": ":open_file_folder: Downloads all your repositories from BitBucket and GitHub locally"
+                },
+                {
+                    "repo": "alessioalex/Nodetuts",
+                    "description": "All the files needed for the nodetuts.com episodes & some node.js tests of my own",
+                    "homepage": "http://www.nodetuts.com"
+                },
+                {
+                    "repo": "IonicaBizau/gif-cli",
+                    "description": ":o: Gif animations in your terminal!"
+                },
+                {
+                    "repo": "alessioalex/dynroute",
+                    "description": "Node CLI tool for dynamic DNS using Route53"
+                },
+                {
+                    "repo": "IonicaBizau/emojic",
+                    "description": ":joy: Emoji in your Node.js command line apps."
+                },
+                {
+                    "repo": "IonicaBizau/github-profile-languages",
+                    "description": ":tv: Create a nice pie chart with the user's programming languages from their GitHub profile.",
+                    "homepage": "http://ionicabizau.github.io/github-profile-languages/"
+                },
+                {
+                    "repo": "flaviusmatis/flexibleArea.js",
+                    "description": "A jQuery plugin that dynamically updates textarea's height to fit the content."
+                },
+                {
+                    "repo": "igstan/ajax-file-upload",
+                    "description": "Ajax file upload using pure JavaScript",
+                    "homepage": "http://igstan.ro/posts/2009-01-11-ajax-file-upload-with-pure-javascript.html"
+                },
+                {
+                    "repo": "stefangabos/Zebra_Tooltips",
+                    "description": "A lightweight and highly configurable jQuery plugin for creating simple but smart and attractive tooltips.",
+                    "homepage": "http://stefangabos.ro/jquery/zebra-tooltips/"
+                },
+                {
+                    "repo": "IonicaBizau/namly",
+                    "description": ":package: A tool for helping you to choose npm package names."
+                },
+                {
+                    "repo": "stefangabos/Zebra_Pin",
+                    "description": "A lightweight and adaptive jQuery plugin for pinning any element to the page or to a container element",
+                    "homepage": "http://stefangabos.ro/jquery/zebra-pin/"
+                },
+                {
+                    "repo": "alessioalex/mastering_express_code",
+                    "description": "Source code for the book \"Mastering Web Application Development with Express\"",
+                    "homepage": "www.packtpub.com/mastering-web-applicatio-development-with-express/book"
+                },
+                {
+                    "repo": "IonicaBizau/node-is-there",
+                    "description": ":negative_squared_cross_mark: A library to check if a file or directory exists in a given path."
+                },
+                {
+                    "repo": "IonicaBizau/idea",
+                    "description": ":bulb: A lightweight CLI tool and module for keeping ideas in a safe place quick and easy."
+                },
+                {
+                    "repo": "IonicaBizau/showalicense.com",
+                    "description": ":scroll: A site to provide an easy way to show licenses and their human-readable explanations.",
+                    "homepage": "http://showalicense.com"
+                },
+                {
+                    "repo": "IonicaBizau/nodeice",
+                    "description": ":moneybag: Another PDF invoice generator"
+                },
+                {
+                    "repo": "IonicaBizau/node-cli-box",
+                    "description": ":rat: A library to generate ASCII boxes via NodeJS",
+                    "homepage": "http://ionicabizau.net/blog/6-generate-ascii-boxes-with-nodejs"
+                },
+                {
+                    "repo": "stefangabos/Zebra_Accordion",
+                    "description": "A tiny (3KB minified) accordion jQuery plugin.",
+                    "homepage": "http://stefangabos.ro/jquery/zebra-accordion/"
+                },
+                {
+                    "repo": "IonicaBizau/git-url-parse",
+                    "description": ":v: A high level git url parser for common git providers."
+                },
+                {
+                    "repo": "IonicaBizau/gh.js",
+                    "description": ":rocket: Tiny GitHub API wrapper for server and client.",
+                    "homepage": "http://ionicabizau.github.io/gh.js/"
+                },
+                {
+                    "repo": "IonicaBizau/learning-nodejs",
+                    "description": ":book: An example-based Node.js tutorial.",
+                    "homepage": "http://ionicabizau.net/"
+                },
+                {
+                    "repo": "IonicaBizau/webcam-snow",
+                    "description": ":tiger: An application that uses the web camera and the hand movements changing the snow direction in the page. Happy New Year! :-)"
+                },
+                {
+                    "repo": "IonicaBizau/node-color-it",
+                    "description": ":art: Flat colors for your Node.js strings."
+                },
+                {
+                    "repo": "eek/rangestepper",
+                    "description": "A jQuery plugin that creates a highly css style-able snappable range input"
+                },
+                {
+                    "repo": "stefangabos/Zebra_TransForm",
+                    "description": "A tiny jQuery plugin for replacing checkboxes, radio buttons and select boxes.",
+                    "homepage": "http://stefangabos.ro/jquery/zebra-transform/"
+                },
+                {
+                    "repo": "IonicaBizau/typpy",
+                    "description": ":v: A better typeof for JavaScript."
+                },
+                {
+                    "repo": "skidding/github-issue-template",
+                    "description": "BDD Issue Template for Github (with Chrome Extension)"
+                },
+                {
+                    "repo": "ghinda/righttasks",
+                    "description": "Browser extension that puts your Google Tasks in a sidebar in Gmail.",
+                    "homepage": "https://chrome.google.com/webstore/detail/hgniockidojcaaolfcbbkaaakbjdebpe/"
+                },
+                {
+                    "repo": "serbanghita/jQuery-Chess",
+                    "description": "Chess chessboard and rules made in jQuery"
+                },
+                {
+                    "repo": "skidding/chrome-imdb-ratings",
+                    "description": "Chrome extension for displaying IMDB ratings in listings"
+                },
+                {
+                    "repo": "eddyb/wiREd",
+                    "description": "web interface for Reverse Engineering and decompilation"
+                },
+                {
+                    "repo": "alessioalex/treeIt",
+                    "description": "Convert your JavaScript objects to HTML, no additional hassle and NO <pre> tags involved."
+                },
+                {
+                    "repo": "eddyb/node-mcsmp"
+                },
+                {
+                    "repo": "alessioalex/is-binary",
+                    "description": "Detects if a file is binary based on its content."
+                },
+                {
+                    "repo": "skidding/cosmos-example",
+                    "description": "Example of loading components and fixtures using Cosmos."
+                },
+                {
+                    "repo": "icflorescu/aspa-express",
+                    "description": "ASPA-Express is an Express/Connect module to use web assets packaged by ASPA"
+                },
+                {
+                    "repo": "serbanghita/jQM-dynamic-popup",
+                    "description": "Lightweight jQuery Mobile plugin based on the popup() method that allows creation of dynamic popups."
+                },
+                {
+                    "repo": "flaviusmatis/plugins",
+                    "description": "A collection of javascript plugins"
+                },
+                {
+                    "repo": "serbanghita/jquery-plugins",
+                    "description": "jQuery plugins made by Serban"
+                },
+                {
+                    "repo": "eek/json-to-jsdoc",
+                    "description": "The official repository for JSON to JSDoc converter."
+                },
+                {
+                    "repo": "igstan/sublime-text-icons",
+                    "description": "Adobe Photoshop utility script to generate Mac OS X document icons for Sublime Text 2"
+                },
+                {
+                    "repo": "stefangabos/Zebra_Cookie",
+                    "description": "An extremely small (~500 bytes minified) jQuery plugin for writing, reading and deleting cookies.",
+                    "homepage": "http://stefangabos.ro/jquery/zebra_cookie/"
+                },
+                {
+                    "repo": "ghinda/actos-soundmenu",
+                    "description": "Actos SoundMenu plasmoid for the KDE Plasma Desktop, controlling sound volume and music playback.",
+                    "homepage": "http://kde-look.org/content/show.php/Actos+SoundMenu?content=163707"
+                },
+                {
+                    "repo": "icflorescu/interiordelight.ro",
+                    "description": "interiordelight.ro",
+                    "homepage": "http://www.interioedelight.ro"
+                },
+                {
+                    "repo": "skidding/play",
+                    "description": "Agnostic frame-skipping animation library"
+                },
+                {
+                    "repo": "skidding/react-data-fetch",
+                    "description": "A good-enough data fetching mixin for React components."
+                },
+                {
+                    "repo": "alessioalex/dev-error-handler",
+                    "description": "HTTP error-handling middleware that displays syntax highlighted source code."
+                },
+                {
+                    "repo": "skidding/react-querystring-router",
+                    "description": "Bare router for React components, using query string as props."
+                },
+                {
+                    "repo": "ghinda/bizcardmaker",
+                    "homepage": "http://bizcardmaker.com/"
+                },
+                {
+                    "repo": "tudorconstantin/expense-tracker",
+                    "description": "expense"
+                },
+                {
+                    "repo": "ghinda/actos-dashboard",
+                    "description": "KWin script for managing windows, apps and activities, for the KDE Plasma Desktop.",
+                    "homepage": "http://kde-look.org/content/show.php/Actos+Dashboard?content=163711"
+                },
+                {
+                    "repo": "alessioalex/try-json-parse",
+                    "description": "Just like JSON.parse(), except that it doesn't throw an error for invalid JSON, it just returns null"
+                },
+                {
+                    "repo": "alessioalex/generic-middleware",
+                    "description": "Like Connect/Express middleware, but you can use it for everything."
+                },
+                {
+                    "repo": "igstan/jbig2.js",
+                    "description": "Under development JavaScript implementation of the JBIG2 specification.",
+                    "homepage": "http://en.wikipedia.org/wiki/JBIG2"
+                },
+                {
+                    "repo": "danburzo/appseeds",
+                    "description": "A toolkit of library-agnostic components for modern JavaScript applications: State Manager, Pub/Sub, Lambda.",
+                    "homepage": "http://danburzo.github.com/appseeds"
+                },
+                {
+                    "repo": "igstan/conway-js",
+                    "description": "Conway's Game of Life in JavaScript. Sources from a code retreat event",
+                    "homepage": "http://en.wikipedia.org/wiki/Conway's_Game_of_Life"
+                },
+                {
+                    "repo": "eddyb/gearbox-node"
+                },
+                {
+                    "repo": "alessioalex/get-folder-size",
+                    "description": "Get the size of a folder by recursively iterating through all its sub(files && folders)."
+                },
+                {
+                    "repo": "ghinda/bluetooth-fxos"
+                },
+                {
+                    "repo": "alessioalex/pump-chain",
+                    "description": "A module that glues pump and bubble-stream-error to make life easier when piping streams internally and returning an outer stream."
+                },
+                {
+                    "repo": "alessioalex/app-title",
+                    "description": "Node module that will setup the process.title for your application automagically"
+                },
+                {
+                    "repo": "mcorlan/atabsplitter",
+                    "description": "A simple web app for splitting a restaurant bill",
+                    "homepage": "http://corlan.org"
+                },
+                {
+                    "repo": "icflorescu/textdiff-patch",
+                    "description": "Apply lean text diff delta patches created by textdiff-create."
+                },
+                {
+                    "repo": "icflorescu/textdiff-create",
+                    "description": "Create lean text diff deltas."
+                },
+                {
+                    "repo": "adrianolaru/generator-staticsite",
+                    "description": "Creates an Assemble boilerplate project with built-in support for SASS (with Bourbon and Neat), CoffeeScript and an optimized build."
+                },
+                {
+                    "repo": "mihaisucan/mozilla-patch-queue",
+                    "description": "The patch queue I use with mercurial for all the work I do for Mozilla."
+                },
+                {
+                    "repo": "alessioalex/pkg-builder",
+                    "description": "Install your app's NPM packages programatically."
+                },
+                {
+                    "repo": "adrianolaru/gibberish",
+                    "description": "Fake, non-sense, random JavaScript data."
+                },
+                {
+                    "repo": "igstan/jSpec",
+                    "description": "Platform agnostic JavaScript BDD framework"
+                },
+                {
+                    "repo": "mcorlan/InfiniteTLChartJS",
+                    "description": "A simple chart with infinite scrollable timeline"
+                },
+                {
+                    "repo": "alessioalex/Cls",
+                    "description": "An interface for classical object oriented programming in JavaScript. "
+                },
+                {
+                    "repo": "alessioalex/inject-html",
+                    "description": "Node module for injecting HTML code before or after the `body` tag into the response."
+                },
+                {
+                    "repo": "alessioalex/git-grep",
+                    "description": "Easily search a git repo in a Node streamy way (by shelling out to git-grep(1))."
+                },
+                {
+                    "repo": "alessioalex/LogIt",
+                    "description": "Logging library for Node.js, store independent, inspired by jog and tracer."
+                },
+                {
+                    "repo": "alessioalex/bubble-stream-error",
+                    "description": "Bubble errors from sub-streams to a master stream."
+                },
+                {
+                    "repo": "alessioalex/nice-error",
+                    "description": "Node.js module for making errors loggable / readable / serializable etc."
+                },
+                {
+                    "repo": "mihaisucan/workspace-jetpack",
+                    "description": "Workspace extension as a Jetpack addon. see https://github.com/robcee/workspace"
+                },
+                {
+                    "repo": "alessioalex/Presentations",
+                    "description": "Presentations"
+                },
+                {
+                    "repo": "piatra/dragDrop",
+                    "description": "drag and drop in browser with upload to nodejs server"
+                },
+                {
+                    "repo": "piatra/webpayments-marketplace",
+                    "description": "implementation of a Web Payments marketplace"
+                },
+                {
+                    "repo": "alessioalex/git-tree",
+                    "description": "Stream the content of a git tree object by shelling out to git-ls-tree(1)"
+                },
+                {
+                    "repo": "skidding/react-animation-loop",
+                    "description": "React mixin for running a callback at 60fps with frame skipping"
+                },
+                {
+                    "repo": "skidding/hacker-comments",
+                    "description": "A browser hack for hackers"
+                },
+                {
+                    "repo": "ignatandrei/MVC4Microformats"
+                },
+                {
+                    "repo": "igstan/hom.js",
+                    "description": "Higher-order messages in JavaScript using proxies"
+                },
+                {
+                    "repo": "alessioalex/git-count-commits",
+                    "description": "Get the total number of commits for a repo and a specific revision by shelling out to git."
+                },
+                {
+                    "repo": "adrianolaru/webpack-config",
+                    "description": "Webpack boilerplate config for projects using react, babel, sass"
+                },
+                {
+                    "repo": "alessioalex/npm-dep-chain",
+                    "description": "Get all the NPM dependencies for a module / set of modules (goes down the stack, for all the subdependencies etc)"
+                },
+                {
+                    "repo": "alessioalex/git-blame",
+                    "description": "Shelling out to git blame in a streaming Node fashion."
+                },
+                {
+                    "repo": "alessioalex/npm-republicate",
+                    "description": "Replicate an NPM module (along with its deps) from registry A to registry B (by publishing it && its deps)."
+                },
+                {
+                    "repo": "alessioalex/parallelize",
+                    "description": "control flow library for parallel async functions; it invokes the callback with the aggregated results or an error"
+                },
+                {
+                    "repo": "alessioalex/split-transform-stream",
+                    "description": "A combination of through2 and split with a straightforward interface."
+                },
+                {
+                    "repo": "victorstanciu/cssloader.js",
+                    "description": "A vanilla JavaScript component for dynamically loading and unloading CSS files"
+                },
+                {
+                    "repo": "cthackers/jClass",
+                    "description": "jClass is a Java Script library that allows you to write highly object-oriented style code."
+                },
+                {
+                    "repo": "alessioalex/spawn-to-readstream",
+                    "description": "Make child_process.spawn behave like a read stream, emit error event with full message (and not emit 'end' event wrongfully)."
+                },
+                {
+                    "repo": "flienteen/tmd-chrome-extension",
+                    "homepage": "https://chrome.google.com/webstore/detail/mkkphmiacpinpddjkjinajkpbmffddjl"
+                },
+                {
+                    "repo": "mihaisucan/Mozilla-Developer-Tools-Installer",
+                    "description": "https://bugzilla.mozilla.org/show_bug.cg…",
+                    "homepage": "http://mozilla.github.com/devtools/2011/install.html"
+                },
+                {
+                    "repo": "skidding/mode",
+                    "description": "A node.js web framework for real-world applications"
+                },
+                {
+                    "repo": "alessioalex/git-authors",
+                    "description": "List all authors that have contributed to a git project in descending order, based on the number of commits."
+                },
+                {
+                    "repo": "cronco/lightsout",
+                    "description": "Discarded code for some small experiment with the lights out logo."
+                },
+                {
+                    "repo": "igstan/xul-commander"
+                }
+            ]
+        },
+        {
+            "name": "TypeScript",
+            "projects": [
+                {
+                    "repo": "xsagul/salariile-ro",
+                    "description": "Salary and tax calculator for Romania: gross to net salary, taxes and fiscal facilities.",
+                    "homepage": "https://salariile.ro"
+                }
+            ]
+        },
+        {
+            "name": "Java",
+            "projects": [
+                {
+                    "repo": "alexo/wro4j",
+                    "description": "New project location is:https://github.com/wro4j/wro4j"
+                },
+                {
+                    "repo": "decebals/pippo",
+                    "description": "Micro Java Web Framework:",
+                    "homepage": "http://pippo.ro"
+                },
+                {
+                    "repo": "eugenp/REST-With-Spring",
+                    "description": "The \"REST With Spring\" Classes:",
+                    "homepage": "http://bit.ly/restwithspring"
+                },
+                {
+                    "repo": "decebals/pf4j",
+                    "description": "Plugin Framework for Java (PF4J)"
+                },
+                {
+                    "repo": "vladmihalcea/flexy-pool",
+                    "description": "FlexyPool adds metrics and failover strategies to a given Connection Pool, allowing it to resize on demand."
+                },
+                {
+                    "repo": "vladmihalcea/hibernate-master-class",
+                    "description": "Hibernate Master Class is an advance course of one of the most popular JPA implementation"
+                },
+                {
+                    "repo": "vladmihalcea/vladmihalcea.wordpress.com",
+                    "description": "Source code for vladmihalcea.com",
+                    "homepage": "http://vladmihalcea.com/"
+                },
+                {
+                    "repo": "rombert/desktop-maven-notifier",
+                    "description": "Desktop Notifier for Maven"
+                },
+                {
+                    "repo": "eugenp/spring-security-oauth"
+                },
+                {
+                    "repo": "eugenp/spring-security-registration"
+                },
+                {
+                    "repo": "vladmihalcea/high-performance-java-persistence",
+                    "description": "The High-Performance Java Persistence book code examples"
+                },
+                {
+                    "repo": "rombert/Maven-Recipe--RPM-Package",
+                    "description": "Maven Recipe: RPM Package",
+                    "homepage": "http://rombertw.wordpress.com/2010/05/20/maven-recipe-delivering-applications-as-rpms/"
+                },
+                {
+                    "repo": "octa-george/Android-GreenDao-Sample",
+                    "description": "working with data stored in SQLite using greenDao"
+                },
+                {
+                    "repo": "rcosnita/eCommerce-RBAC",
+                    "description": "This project intends to provide a security system implementation fully compliant with RBAC standard. This security system is modeled starting from eCommerce applications security requirements."
+                },
+                {
+                    "repo": "MihaiBalint/TimisoaraPublicTransport",
+                    "description": "An Android App that scrapes public transport information (times/connections) and shows it on your Android.",
+                    "homepage": "http://mihaibalint.github.com/TimisoaraPublicTransport"
+                },
+                {
+                    "repo": "adrcotfas/Goodtime",
+                    "description": "Productivity app for Android",
+                    "homepage": "https://play.google.com/store/apps/details?id=com.apps.adrcotfas.goodtime"
+                },
+                {
+                    "repo": "eugenp/reddit-app"
+                },
+                {
+                    "repo": "devsprint/jersey-netty-container",
+                    "description": "Netty based container implementation for Jersey"
+                },
+                {
+                    "repo": "cosminstefanxp/Restaurant-Table-Order-Management-Demo",
+                    "description": "The project consists in an Android application that can be used by employees in a restaurant to handle the clients, their orders and can help them easily find free tables or place orders. This is only a demo application, created mainly for proof of proper user-mobile interaction."
+                },
+                {
+                    "repo": "rombert/gwt-dispatch-sample",
+                    "description": "Sample GWT-dispatch project",
+                    "homepage": "http://code.google.com/p/gwt-dispatch/wiki/GettingStarted"
+                },
+                {
+                    "repo": "cosminstefanxp/University-Management-System",
+                    "description": "The project is a huge one and consists of a university management system, that handles everything from user-management (students/teachers/secretaries), to curriculum management (adding/editing/deleting subjects, teachers, teaching activities), schedule management, exam scheduling, grading system. "
+                },
+                {
+                    "repo": "eugenp/java-stackexchange",
+                    "description": "Java Stackexchange 2.1 API"
+                },
+                {
+                    "repo": "rombert/Maven-Recipe---GWT-development-profile",
+                    "description": "Sample code for http://rombertw.wordpress.com/2011/03/05…",
+                    "homepage": "http://rombertw.wordpress.com/2011/03/05/maven-recipe-gwt-development-profile/"
+                },
+                {
+                    "repo": "vladmihalcea/db-util",
+                    "description": "Db Utilities"
+                },
+                {
+                    "repo": "eugenp/selenium",
+                    "description": "selenium"
+                },
+                {
+                    "repo": "kovacshuni/koauth-samples",
+                    "description": "Example applications for how to use the KOAuth library."
+                },
+                {
+                    "repo": "aismail/PredatorWS",
+                    "description": "Predator Web Service"
+                },
+                {
+                    "repo": "aismail/AndroAR",
+                    "description": "Android Augmented Reality, based on the AndroRemote project"
+                },
+                {
+                    "repo": "aismail/mrts",
+                    "description": "Map-Reduce for Time Series"
+                },
+                {
+                    "repo": "rombert/projecteuler",
+                    "description": "Solutions for project euler",
+                    "homepage": "http://projecteuler.net/"
+                },
+                {
+                    "repo": "BoldijarPaul/Tic-Tac-Toe-Android-Live-Wallpaper",
+                    "description": "This is a simple Tic Tac Toe game made using libGDX as a live wallpaper for android."
+                },
+                {
+                    "repo": "eugenp/spring-hypermedia-api"
+                },
+                {
+                    "repo": "alexo/pngtastic",
+                    "description": "Github mirror of pngtastic java open source project (slightly modified - using maven build system instead of ant)",
+                    "homepage": "http://code.google.com/p/pngtastic/"
+                },
+                {
+                    "repo": "devsprint/addressbook",
+                    "description": "REST Service that use Protocol Buffer data representation and Netty as transport."
+                },
+                {
+                    "repo": "octa-george/Android-Twitter-Login-Sample",
+                    "description": "using twitter4j and gradle"
+                },
+                {
+                    "repo": "eugenp/stackexchange2twitter",
+                    "description": "Tweets the Top Questions from various StackExchange Q&A Sites"
+                },
+                {
+                    "repo": "alexbuicescu/android-workshop"
+                },
+                {
+                    "repo": "aismail/KinectHacking",
+                    "description": "Boilerplate code for getting started with Kinect on Java and Linux"
+                },
+                {
+                    "repo": "gpanther/java-nat-sort",
+                    "description": "Java implementation of the \"natural sort\" (also known as Alphanum sort) algorithm",
+                    "homepage": "http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22natural-comparator%22"
+                },
+                {
+                    "repo": "rcosnita/rdbms-reduce",
+                    "description": "This is a distributed reduce exercise for a scenario when resource ids are stored independently of resource details."
+                },
+                {
+                    "repo": "alexo/diffable",
+                    "description": "Unofficial mirror of diffable project",
+                    "homepage": "http://code.google.com/p/diffable"
+                },
+                {
+                    "repo": "BoldijarPaul/itfest-2015-android-app",
+                    "description": "ITFest 2015 ,  7/11/2015 Hackathon , mobile."
+                },
+                {
+                    "repo": "cosminstefanxp/Weazzer",
+                    "description": "An Android weather app, that suggests what type of clothes should be worn, based on the current weather temperature and conditions. The app also has the capability of learning the user's preferences, so if one, for example, wears only a T-Shirt at 15 degrees, the app will make better suggestions next time."
+                },
+                {
+                    "repo": "mihaisoloi/HadoopTDG",
+                    "description": "Hadoop The Definitive Guide"
+                },
+                {
+                    "repo": "alexo/SAML-2.0",
+                    "description": "A mirror of Shibboleth projects svn repository containing SAML 2.0 implementations",
+                    "homepage": "http://shibboleth.internet2.edu"
+                },
+                {
+                    "repo": "rombert/mantis-project-migrator"
+                },
+                {
+                    "repo": "rombert/email-sender",
+                    "description": "Dependency Injection showcase - Email Sender App",
+                    "homepage": "http://www.slideshare.net/rombertw/dependency-injection-spring-guice-osgi"
+                },
+                {
+                    "repo": "alexo/less4java",
+                    "description": "A mirror of the less4java project hosted on google code",
+                    "homepage": "http://code.google.com/p/less4java"
+                },
+                {
+                    "repo": "rombert/Maven-Recipe---Aggregate-Jar",
+                    "description": "This project shows how to build a single jar out of all the jar-packaged modules.",
+                    "homepage": "http://rombertw.wordpress.com/2010/05/14/maven-recipe-building-an-aggregate-jar/"
+                },
+                {
+                    "repo": "BoldijarPaul/sda-android-app",
+                    "description": "Aplicatie android cu tabele de dispersie prin liste inlantuite."
+                },
+                {
+                    "repo": "adreghiciu/org.ops4j.pax.sham",
+                    "description": "Pax Sham (OSGi Mocking)"
+                },
+                {
+                    "repo": "mihneadb/Pong",
+                    "description": "the classic Pong game"
+                },
+                {
+                    "repo": "csoroiu/lambdamatchers",
+                    "description": "This library implements some hamcrest matchers usable with Java 8 and a set of utility functions built on top of them."
+                }
+            ]
+        },
+        {
+            "name": "C#",
+            "projects": [
+                {
+                    "repo": "etishor/Metrics.NET",
+                    "description": "The Metrics.NET library provides a way of instrumenting applications with custom metrics (timers, histograms, counters etc) that can be reported in various ways and can provide insights on what is happening inside a running application."
+                },
+                {
+                    "repo": "etishor/CQRSEventSourcingSample",
+                    "description": "Sample project built to demonstrate CQRS with Event Sourcing with the help of Jonathan Oliver's EventStore, NanoMessageBus, CommonDomain and StorageAccess projects"
+                },
+                {
+                    "repo": "RoliSoft/RS-TV-Show-Tracker",
+                    "description": "Keep track of your TV shows with a nice WPF application.",
+                    "homepage": "https://tvshowtracker.net/"
+                },
+                {
+                    "repo": "etishor/SerializationTests",
+                    "description": "Collection of tests for object serialization with various serialization libraries"
+                },
+                {
+                    "repo": "etishor/WCF-Ioc-Nhibernate-Sample",
+                    "description": "Sample project demonstrating the usage of NHibernate with IOC in a WCF context"
+                },
+                {
+                    "repo": "paratechnical/Seringa",
+                    "description": "Seringa - SQL Injection framework"
+                },
+                {
+                    "repo": "myo/Experimental",
+                    "description": "Any Experimental (Not Ready For Release) Software goes here."
+                },
+                {
+                    "repo": "etishor/ConcurrencyUtilities",
+                    "description": ".NET Concurrency Utilities"
+                },
+                {
+                    "repo": "Therzok/ForkStalkSharp",
+                    "description": "Stalk the forks for any commits that haven't had pull requests."
+                },
+                {
+                    "repo": "paratechnical/RadixTree",
+                    "description": "Radix Tree Implementation",
+                    "homepage": "http://paratechnical.blogspot.com"
+                },
+                {
+                    "repo": "etishor/TestDataGenerator",
+                    "description": "Utility to fill objects with test data"
+                },
+                {
+                    "repo": "etishor/NHibernate.Caches.Membase",
+                    "description": "NHibernate Cache provider for Membase"
+                },
+                {
+                    "repo": "vnvizitiu/AOP",
+                    "description": "This is a repository of AOP techniques"
+                },
+                {
+                    "repo": "chronium/ChronosEngine"
+                },
+                {
+                    "repo": "chronium/Chronos-VM-2",
+                    "description": "The new version of the Chronos Virtual Machine."
+                },
+                {
+                    "repo": "Cosmin-Parvulescu/Event.NET",
+                    "description": "A social event planning web application"
+                },
+                {
+                    "repo": "timotei/egp_story",
+                    "description": "Experimental Gameplay September Entry - Story Game"
+                },
+                {
+                    "repo": "paratechnical/PrefixTreeCSharp",
+                    "description": "Prefix Tree Implementation in C#",
+                    "homepage": "http://paratechnical.blogspot.ro/"
+                },
+                {
+                    "repo": "quitrk/MiniDeskTube",
+                    "description": "YouTube Windows desktop application"
+                },
+                {
+                    "repo": "myo/LeagueSharp"
+                }
+            ]
+        },
+        {
+            "name": "CSS",
+            "projects": [
+                {
+                    "repo": "DanielPintilei/Cake",
+                    "description": "Yummy syntax theme for Atom, Brackets, Sublime Text and Visual Studio Code",
+                    "homepage": "https://danielpintilei.cf/Cake"
+                },
+                {
+                    "repo": "DanielPintilei/cake-atom-syntax",
+                    "description": "Yummy syntax theme for Atom",
+                    "homepage": "https://danielpintilei.cf/Cake"
+                }
+            ]
+        },
+        {
+            "name": "HTML",
+            "projects": [
+                {
+                    "repo": "acasaprogramming/Minimal-Portfolio-with-Bootstrap-3-and-Shuffle.js"
+                },
+                {
+                    "repo": "OvidiuCaba/StatisticsRomania"
+                },
+                {
+                    "repo": "harababurel/homework",
+                    "description": "collection of lab projects and homework for university"
+                }
+            ]
+        },
+        {
+            "name": "C",
+            "projects": [
+                {
+                    "repo": "clawoo/AsteroidsCocos2D-x",
+                    "description": "An Asteroids game implemented in Cocos2D-x"
+                },
+                {
+                    "repo": "clawoo/BreakoutCocos2D-x",
+                    "homepage": "Porting of the How To Create A Breakout Game with Box2D and Cocos2D Tutorial by Ray Wenderlich to Cocos2D-x"
+                },
+                {
+                    "repo": "clawoo/CuteAPultCocos2D-x",
+                    "description": "A Cocos2D-x port of the How To Make a Catapult Shooting Game tutorial by Gustavo Ambrozio"
+                },
+                {
+                    "repo": "catalinionita/Ecryptfs-Tools-for-Android",
+                    "description": "User space tools and libraries that enable ecryptfs functionality in Android"
+                },
+                {
+                    "repo": "clawoo/SimpleGameCocos2D-x",
+                    "description": "A porting of the popular Cocos2D tutorial by Ray Wenderlich to Cocos2D-x"
+                },
+                {
+                    "repo": "clawoo/TileBasedGameCocos2D-x",
+                    "description": "A porting of the Cocos2D tutorial by Ray Wenderlich to Cocos2D-x"
+                },
+                {
+                    "repo": "clawoo/PongCocos2D-x",
+                    "description": "A Cocos2D-x implementation of the classic game of Pong"
+                },
+                {
+                    "repo": "clawoo/SimpleGamePart3Cocos2D-x",
+                    "description": "A porting of the popular Cocos2D tutorial Part 3 by Ray Wenderlich to Cocos2D-x"
+                },
+                {
+                    "repo": "clawoo/SimpleGamePart2Cocos2D-x",
+                    "description": "A porting of the popular Cocos2D tutorial Part 2 by Ray Wenderlich to Cocos2D-x"
+                },
+                {
+                    "repo": "bogdanm/eLuaBrain",
+                    "description": "32-bit autonomous computer based on eLua",
+                    "homepage": "http://eluabrain.blogspot.com"
+                },
+                {
+                    "repo": "vpalos/loomiere",
+                    "description": "High-performance pseudo-streaming server."
+                },
+                {
+                    "repo": "lexmazter/dellstreak5-kernel-3.4",
+                    "description": "New kernel for Dell Streak 5, based on CAF MSM 3.4"
+                },
+                {
+                    "repo": "vpalos/lua-ttyrant",
+                    "description": "A Lua binding for the TokyoTyrant (C) API."
+                },
+                {
+                    "repo": "virtosubogdan/ProiectPRC1",
+                    "description": "laboratory project,c",
+                    "homepage": "http://labs.cs.upt.ro/labs/sprc/html/index.html"
+                },
+                {
+                    "repo": "AndreiDuma/arch-battery",
+                    "description": "Battery status utility for Fujitsu Esprimo Mobile v6555 & Arch Linux."
+                },
+                {
+                    "repo": "clawoo/TileBasedGamePart2Cocos2D-x",
+                    "description": "A porting of the Cocos2D tutorial part 2 by Ray Wenderlich to Cocos2D-x"
+                },
+                {
+                    "repo": "popdog123/hardware_qcom_gps"
+                },
+                {
+                    "repo": "razvand/snippets",
+                    "description": "Snippets, scripts, config files",
+                    "homepage": "http://swarm.cs.pub.ro/gitweb/?p=razvan-code.git;a=summary"
+                },
+                {
+                    "repo": "razvand/osss",
+                    "description": "Open Source Summer School"
+                },
+                {
+                    "repo": "dapetcu21/dsra",
+                    "description": "Dead Simple Remote Audio - Real-time audio streaming / remote speakers"
+                },
+                {
+                    "repo": "clawoo/CCRenderTextureCocos2D-x",
+                    "description": "Create Dynamic Textures with CCRenderTexture in Cocos2D-x sample project"
+                },
+                {
+                    "repo": "clawoo/TileBasedGamePart3Cocos2D-x",
+                    "description": "A porting of the Cocos2D tutorial by GeekAndDad.com to Cocos2D-x. Work on progress."
+                }
+            ]
+        },
+        {
+            "name": "C++",
+            "projects": [
+                {
+                    "repo": "rodan/ds3231",
+                    "description": "arduino library for DS3231 RTC",
+                    "homepage": "http://www.maxim-ic.com/datasheet/index.mvp/id/4627"
+                },
+                {
+                    "repo": "jaruba/PowderNPAPI",
+                    "description": "(deprecated) Peerflix interface for the browser. (npapi plugin)"
+                },
+                {
+                    "repo": "cprogrammer1994/Python-ComputeShader",
+                    "description": "OpenGL 4.3 required"
+                },
+                {
+                    "repo": "rodan/ds3234",
+                    "description": "arduino library for DS3234 RTC",
+                    "homepage": "http://www.maxim-ic.com/datasheet/index.mvp/id/4051"
+                },
+                {
+                    "repo": "cprogrammer1994/ModernGL",
+                    "description": "modern OpenGL binding for Python",
+                    "homepage": "https://pythonhosted.org/ModernGL/"
+                },
+                {
+                    "repo": "phaser/phOS",
+                    "description": "A small OS for me to play and test ideas"
+                },
+                {
+                    "repo": "wefgef/TopCoder"
+                },
+                {
+                    "repo": "xfurry/ScriptDev2_2010",
+                    "description": "Old SD2 scripts from Spidernet"
+                },
+                {
+                    "repo": "rusucosmin/cplusplus",
+                    "description": "my cpp files for different problems or contests"
+                },
+                {
+                    "repo": "xfurry/custom_sd2",
+                    "homepage": "Read README file before you modify anything!"
+                },
+                {
+                    "repo": "alzwded/AltTabber",
+                    "description": "A multi monitor friendly alternative for Windows (r) 7's Alt-Tab that's also cool for heavy keyboard users"
+                },
+                {
+                    "repo": "mihaibivol/Xapian-Testing",
+                    "description": "Testing repo for Xapian Dynamic Snippets"
+                },
+                {
+                    "repo": "rusucosmin/Hai-la-Olimpiada",
+                    "description": "Some of the problems and sources discussed"
+                },
+                {
+                    "repo": "rodan/honeywell_hsc_ssc_i2c",
+                    "description": "avr library for honeywell hsc and ssc series pressure sensors (i2c version)"
+                }
+            ]
+        },
+        {
+            "name": "ActionScript",
+            "projects": [
+                {
+                    "repo": "badu/SparkComponents",
+                    "description": "Missing Spark Components on Flex SDK 4.6.0",
+                    "homepage": "http://www.badu.ro"
+                },
+                {
+                    "repo": "cosmindolha/ParticleDesigner",
+                    "description": "Particle Designer for the Starling framework (ActionScript 3)"
+                },
+                {
+                    "repo": "cipriancaba/flash-console",
+                    "description": "flash-console fork from https://code.google.com/p/flash-console/"
+                }
+            ]
+        },
+        {
+            "name": "Go",
+            "projects": [
+                {
+                    "repo": "rif/spark",
+                    "description": "Emergency web server"
+                },
+                {
+                    "repo": "rif/lov3lyme",
+                    "description": "Photo contest website"
+                },
+                {
+                    "repo": "gpanther/js-geolocation",
+                    "description": "A client-side geolocation service",
+                    "homepage": "http://www.grey-panther.net/js-geolocation/"
+                },
+                {
+                    "repo": "rif/cache2go",
+                    "description": "Simple go object caching library with expiration capabilities"
+                },
+                {
+                    "repo": "rif/gmail2go",
+                    "description": "Simple gmail multiple account mail notification command line"
+                },
+                {
+                    "repo": "adrg/xdg",
+                    "description": "Go implementation of the XDG Base Directory Specification"
+                },
+                {
+                    "repo": "adrg/sysinfo",
+                    "description": "Provides system information"
+                },
+                {
+                    "repo": "adrg/libvlc-go",
+                    "description": "Golang bindings for libvlc"
+                },
+                {
+                    "repo": "adrg/youtube-go",
+                    "description": "Search Youtube and get video information"
+                }
+            ]
+        },
+        {
+            "name": "Haskell",
+            "projects": [
+                {
+                    "repo": "haskell-ro/haskell-workshop",
+                    "description": "\"Tweλve days of functional programming\" Workshop @ ROSEdu Summer Workshops"
+                },
+                {
+                    "repo": "spyked/negotiator",
+                    "description": "automated negotiator with bounded rational agents"
+                },
+                {
+                    "repo": "spyked/writer-monkey",
+                    "description": "Markov text generator written in Haskell"
+                }
+            ]
+        },
+        {
+            "name": "Lua",
+            "projects": [
+                {
+                    "repo": "luadns/dns",
+                    "description": "Example DNS repository",
+                    "homepage": "http://www.luadns.com/help.html"
+                },
+                {
+                    "repo": "seastorm/test-code-samples",
+                    "description": "Various pieces of code (often unfinished) that can be useful"
+                }
+            ]
+        },
+        {
+            "name": "Objective-C",
+            "projects": [
+                {
+                    "repo": "sebyddd/SDVersion",
+                    "description": ":iphone: Lightweight Cocoa library for detecting the running device's model and screen size."
+                },
+                {
+                    "repo": "rolandleth/LTHPasscodeViewController",
+                    "description": "iOS 7 style Passcode Lock"
+                },
+                {
+                    "repo": "bpoplauschi/BPForms",
+                    "description": "Dynamic forms for iPhone/iPad - iOS 6, 7 and later"
+                },
+                {
+                    "repo": "sebyddd/SDFeedParser",
+                    "description": ":rocket: The easiest and most effective way to parse your Wordpress blog's feed on iOS."
+                },
+                {
+                    "repo": "sebyddd/SDRecordButton",
+                    "description": ":video_camera: A handy UIButton subclass, meant to be used as a recording button."
+                },
+                {
+                    "repo": "alexbumbu/ABMenuTableViewCell",
+                    "description": "Highly customizable, yet simple to use, solution for UITableViewCell right menu, shown by ''swipe to delete' gesture. "
+                },
+                {
+                    "repo": "rolandleth/LTHMonthYearPickerView",
+                    "description": "Simple to use month & year picker view"
+                },
+                {
+                    "repo": "cyupa/JenkinsCI-iOS",
+                    "description": "A Jenkins job setup for your XCode project."
+                },
+                {
+                    "repo": "adig/RemoteImageView",
+                    "description": "Easy to use, fast and configurable replacement for UIImageView that takes care of loading remote pictures"
+                },
+                {
+                    "repo": "lucianboboc/LBCollectionModel",
+                    "description": "Sample project which implements the \"Load more\" option using a bottom spinner (UIActivityIndicatorView)."
+                },
+                {
+                    "repo": "vladubogdan/GameDevHelperAPI-Cocos2d",
+                    "description": "This repository contains the code and example projects for loading files generated by SpriteHelper and LevelHelper in Cocos2d."
+                },
+                {
+                    "repo": "sebyddd/SDRoundedButton",
+                    "description": ":crystal_ball: Simple Objective-C implementation of UIButton class with extra features."
+                },
+                {
+                    "repo": "lucianboboc/LBCache",
+                    "description": "LBCache is an asynchronous image cache framework for iOS"
+                },
+                {
+                    "repo": "idancali/picky-ios",
+                    "description": "The Picky iOS SDK allows your iOS app to easily perform searches against a Picky search engine."
+                },
+                {
+                    "repo": "vadeara/wsdl2objc",
+                    "description": "This is wsdl2objc google.code fork added blocks and fixing delegates methods."
+                },
+                {
+                    "repo": "lucianboboc/LBLocation",
+                    "description": "LBLocation class will help you get the user location very easy and make forward and reverse geocoding."
+                },
+                {
+                    "repo": "vladubogdan/GameDevHelperAPI-SpriteKit",
+                    "description": "GameDevHelperAPI-SpriteKit"
+                },
+                {
+                    "repo": "adig/UIView-RevealAnimation",
+                    "description": "UIView category that allows creating mask reveal animations"
+                },
+                {
+                    "repo": "MihaiDamian/Cube-transition-example",
+                    "description": "A sample app that demos the use of UIViews as OpenGL textures for implementing custom view controller transitions"
+                },
+                {
+                    "repo": "MihaiDamian/Box2DTutorial",
+                    "description": "A tutorial on using Box2D in a UIKit based app"
+                },
+                {
+                    "repo": "sebyddd/Funicle",
+                    "description": ":bowtie: Fun animated small dots that follow your finger."
+                },
+                {
+                    "repo": "lucianboboc/AudioVideoTest",
+                    "description": "Sample project which uses AVFoundation framework classes to play,record a sound, vibrate, play and edit a movie."
+                },
+                {
+                    "repo": "alexbumbu/ABDataSourceController",
+                    "description": "Simple Objective-C and Swift implementation for getting rid of your UITableView & UICollectionView delegate and data source code from your UIViewController and share it between UIViewControllers."
+                }
+            ]
+        },
+        {
+            "name": "Perl",
+            "projects": [
+                {
+                    "repo": "trizen/youtube-viewer",
+                    "description": "A lightweight application for searching and streaming videos from YouTube.",
+                    "homepage": "http://trizenx.blogspot.ro/2012/03/gtk-youtube-viewer.html"
+                },
+                {
+                    "repo": "trizen/obmenu-generator",
+                    "description": "A fast menu generator for the Openbox Window Manager.",
+                    "homepage": "http://trizenx.blogspot.ro/2012/02/obmenu-generator.html"
+                },
+                {
+                    "repo": "trizen/sidef",
+                    "description": "A modern object-oriented programming language, implemented in Perl.",
+                    "homepage": "http://rosettacode.org/wiki/Sidef"
+                },
+                {
+                    "repo": "trizen/alsi",
+                    "description": "A command-line system information tool for Arch Linux.",
+                    "homepage": "http://trizenx.blogspot.ro/2012/08/alsi.html"
+                },
+                {
+                    "repo": "trizen/trizen",
+                    "description": "Lightweight AUR Package Manager",
+                    "homepage": "https://aur.archlinux.org/packages/trizen/"
+                },
+                {
+                    "repo": "trizen/menutray",
+                    "description": "A simple GTK+ application menu tray.",
+                    "homepage": "http://trizenx.blogspot.ro/2012/02/menutray.html"
+                },
+                {
+                    "repo": "trizen/perl-scripts",
+                    "description": "Some day-to-day Perl scripts which prove some ideas or implement some useful practicability.",
+                    "homepage": "http://trizenx.blogspot.com"
+                },
+                {
+                    "repo": "stefansbv/sqitch-gui",
+                    "description": "GUI for Sqitch - Simple SQL change management"
+                },
+                {
+                    "repo": "stefansbv/Tpda3",
+                    "description": "Tiny Perl Database Application with Perl Tk (and experimental wxPerl) front-end.",
+                    "homepage": "http://stefansuciu.ro/tpda3/"
+                },
+                {
+                    "repo": "raulmatei/Mojolicious-Plugin-Email",
+                    "description": "Mojolicious Plugin for sending emails"
+                },
+                {
+                    "repo": "trizen/obbrowser",
+                    "description": "A simple script for Openbox which recursively browses the filesystem through pipe menus (with icons)",
+                    "homepage": "http://trizenx.blogspot.ro/2012/12/obbrowser.html"
+                },
+                {
+                    "repo": "trizen/clyrics",
+                    "description": "An extensible lyrics fetcher, with daemon support for cmus and mocp.",
+                    "homepage": "http://trizenx.blogspot.ro/2013/02/mocp-lyrics.html"
+                },
+                {
+                    "repo": "stefansbv/qdepo",
+                    "description": "Query deposit for database to spreadsheet data export"
+                },
+                {
+                    "repo": "trizen/language-benchmarks",
+                    "description": "A simple benchmark system for compiled and interpreted languages."
+                },
+                {
+                    "repo": "stefansbv/Tpda3-Devel",
+                    "description": "Generate Tpda3 applications."
+                },
+                {
+                    "repo": "stefansbv/tpda3-notar",
+                    "description": "Tpda3 Application - Notar (lang: Romanian)"
+                },
+                {
+                    "repo": "stefansbv/delicios",
+                    "description": "A cooking recipes web application built with Dancer2 and Bootstrap3."
+                },
+                {
+                    "repo": "stefansbv/perl-business-ro-cif",
+                    "description": "Validate Romanian CIF"
+                },
+                {
+                    "repo": "slaash/scripts",
+                    "description": "RubyScripts"
+                }
+            ]
+        },
+        {
+            "name": "PHP",
+            "projects": [
+                {
+                    "repo": "scribu/wp-posts-to-posts",
+                    "description": "Efficient many-to-many connections between posts, pages, custom post types, users.",
+                    "homepage": "http://wordpress.org/plugins/posts-to-posts/"
+                },
+                {
+                    "repo": "tzyganu/UMC1.9",
+                    "description": "New Ultimate Module Creator for Magento 1.7 +"
+                },
+                {
+                    "repo": "scribu/wp-scb-framework",
+                    "description": "Utilities for speeding up WordPress plugin and theme development",
+                    "homepage": "https://github.com/scribu/wp-scb-framework/wiki"
+                },
+                {
+                    "repo": "tzyganu/Switcher",
+                    "description": "Configurable products switcher"
+                },
+                {
+                    "repo": "c10b10/wp-cli-deploy",
+                    "description": "A WP-Cli command that allows you to deploy the local database or uploads directory to a remote server using ssh."
+                },
+                {
+                    "repo": "avenirer/CodeIgniter-MY_Model",
+                    "description": "Base model (MY_Model) for the Codeigniter framework."
+                },
+                {
+                    "repo": "Laravel-Backpack/CRUD",
+                    "description": "Admin panels the right way in Laravel. Needs [Backpack\\Base](https://github.com/Laravel-Backpack/Base) to be installed.",
+                    "homepage": "http://backpackforlaravel.com"
+                },
+                {
+                    "repo": "scribu/wp-phptidy",
+                    "description": "Automatically format PHP code to meet the WordPress Coding Standards",
+                    "homepage": "http://magp.ie/2011/01/10/tidy-and-format-your-php-and-meet-wordpress-standards-on-coda-and-textwrangler/"
+                },
+                {
+                    "repo": "scribu/wp-query-multiple-taxonomies",
+                    "description": "WordPress plugin for allowing advanced taxonomy queries.",
+                    "homepage": "http://wordpress.org/plugins/query-multiple-taxonomies/"
+                },
+                {
+                    "repo": "filipcte/jobberbase",
+                    "description": "  Jobberbase is open-source job board software  http://www.jobberbase.com"
+                },
+                {
+                    "repo": "tzyganu/Magento2SampleModule",
+                    "description": "This is where I would put a Magento 2.0 Sample CRUD module if I had one."
+                },
+                {
+                    "repo": "ionutvmi/master-login-system",
+                    "description": "An advanced login system build upon bootstrap with lots of features built in."
+                },
+                {
+                    "repo": "tzyganu/moduleCreator"
+                },
+                {
+                    "repo": "tzyganu/stock-filter",
+                    "description": "Magento Stock Filter"
+                },
+                {
+                    "repo": "avenirer/MY_Upload",
+                    "description": "An addition to the CI_Upload, that allows for multiple files upload."
+                },
+                {
+                    "repo": "avenirer/codeigniter-matches-cli",
+                    "description": "Codeigniter Matches is a PHP CLI script that allows you to write controllers, models and views faster."
+                },
+                {
+                    "repo": "tzyganu/rule-products",
+                    "description": "Create magento product pages based on rules"
+                },
+                {
+                    "repo": "avenirer/CodeIgniter-multilanguage-site",
+                    "description": "A multi-language site created in CodeIgniter 3"
+                },
+                {
+                    "repo": "scribu/wp-term-management-tools",
+                    "description": "A WordPress plugin to help with taxonomy term management",
+                    "homepage": "http://wordpress.org/extend/plugins/term-management-tools/"
+                },
+                {
+                    "repo": "ionutvmi/master-comments-system",
+                    "description": "A simple php/mysql comment system meant to be easy to implement."
+                },
+                {
+                    "repo": "petrepatrasc/blizzard-starcraft-api",
+                    "description": "A PHP 5.3+ wrapper for the Starcraft 2 API, stand-alone or as a Symfony 2 Bundle",
+                    "homepage": "http://petrepatrasc.github.io/blizzard-starcraft-api/"
+                },
+                {
+                    "repo": "tzyganu/MagentoTranslationTool",
+                    "description": "EasylifeTranslation"
+                },
+                {
+                    "repo": "radutopala/skype-bot-php",
+                    "description": "PHP CLI/Library for the Skype Bot API"
+                },
+                {
+                    "repo": "tzyganu/GridEnhancer",
+                    "description": "Magento Grid Enhancer"
+                },
+                {
+                    "repo": "tzyganu/CmsRewrites",
+                    "description": "Small Magento extension that allows you to generate rewrites rules for cms pages for different stores"
+                },
+                {
+                    "repo": "tzyganu/WhoIsOnMageOverflow"
+                },
+                {
+                    "repo": "scribu/wp-lib-posts-to-posts",
+                    "description": "Library code for Posts 2 Posts",
+                    "homepage": "http://github.com/scribu/wp-posts-to-posts"
+                },
+                {
+                    "repo": "scribu/wp-smart-archives-reloaded",
+                    "description": "WordPress plugin to create post archive pages",
+                    "homepage": "http://wordpress.org/extend/plugins/smart-archives-reloaded/"
+                },
+                {
+                    "repo": "scribu/wp-category-checklist-tree",
+                    "description": "  Preserves the category hierarchy on the post editing screen",
+                    "homepage": "http://wordpress.org/plugins/category-checklist-tree"
+                },
+                {
+                    "repo": "scribu/wp-proper-network-activation",
+                    "description": "A WordPress plugin to fix network activation on multisite installs",
+                    "homepage": "http://wordpress.org/extend/plugins/proper-network-activation/"
+                },
+                {
+                    "repo": "avenirer/CodeIgniter-Image-nation",
+                    "description": "Codeigniter image library for automatic crop and/or resize of images"
+                },
+                {
+                    "repo": "scribu/wp-smarter-navigation",
+                    "description": "A WordPress plugin that generates previous & next post links based on referrer.",
+                    "homepage": "http://wordpress.org/extend/plugins/smarter-navigation/"
+                },
+                {
+                    "repo": "avenirer/Assetor",
+                    "description": "Codeigniter library for working with css/less/js assets (unifies files in one file, minifies files)"
+                },
+                {
+                    "repo": "scribu/wp-scb-framework-example",
+                    "description": "Example plugin using scbFramework",
+                    "homepage": "http://wordpress.org/extend/plugins/scb-framework/"
+                },
+                {
+                    "repo": "tzyganu/EasylifeTag",
+                    "description": "A small magento extension that turns your tags urls from 'tag/product/list/tagId/10' to 'tag/tag-here'"
+                },
+                {
+                    "repo": "cosmin-harangus/ZeTwig",
+                    "description": "The module was merged into ZfcTwig. Further development will be done there."
+                },
+                {
+                    "repo": "nightsh/kcfinder",
+                    "description": "KCFinder fork, possible project adoption from Pavel Tzonkov - http://kcfinder.sunhater.com/"
+                },
+                {
+                    "repo": "tzyganu/MageKarma"
+                },
+                {
+                    "repo": "radutopala/TSSAutomailerBundle",
+                    "description": "Swiftmailer Spool for Doctrine packaged into a Symfony2 Bundle",
+                    "homepage": "http://packagist.org/packages/tss/automailer-bundle"
+                },
+                {
+                    "repo": "tzyganu/direct-link"
+                },
+                {
+                    "repo": "vlad-ghita/selectbox_link_field_combo",
+                    "description": "Field for chained selectboxes for SymphonyCMS backend."
+                },
+                {
+                    "repo": "scribu/wp-hyper-admins",
+                    "description": "Give even more power to super-admins",
+                    "homepage": "http://wordpress.org/extend/plugins/hyper-admins/"
+                },
+                {
+                    "repo": "scribu/wp-press-this-reloaded",
+                    "description": "An enhanced version of the PressThis bookmarklet in WordPress",
+                    "homepage": "http://wordpress.org/extend/plugins/press-this-reloaded/"
+                },
+                {
+                    "repo": "necenzurat/2parale",
+                    "description": ":rocket: Super-simple, minimum abstraction 2Parale API wrapper."
+                },
+                {
+                    "repo": "avenirer/CI-configuration-verifier",
+                    "description": "Controller that helps you verify the correct configuration/installment of a CodeIgniter Framework"
+                },
+                {
+                    "repo": "scribu/wp-custom-field-taxonomies",
+                    "description": "Convert custom field values to taxonomy terms",
+                    "homepage": "http://scribu.net/wordpress/custom-field-taxonomies"
+                },
+                {
+                    "repo": "tzyganu/floating-message"
+                },
+                {
+                    "repo": "Mayhem93/Simblog",
+                    "description": "Simblog aims to be one of the most easy-to-use and lightweight blogging platforms. It emphasizes user experience, workflow, and ease of use without neglecting usability and extensibility. It will take full advantage of what HTML5 and CSS3 have to offer without delving too deeply into experimental features."
+                },
+                {
+                    "repo": "avenirer/CodeIgniter-Postal",
+                    "description": "CodeIgniter message library"
+                },
+                {
+                    "repo": "tzyganu/m2-breadcrumbs",
+                    "description": "Magento 2 page breadcrumbs"
+                },
+                {
+                    "repo": "scribu/wp-user-management-tools",
+                    "description": "Allows super-admins to quickly add users to a particular blog in a multisite installation.",
+                    "homepage": "http://wordpress.org/extend/plugins/user-management-tools/"
+                },
+                {
+                    "repo": "ionutvmi/master_autoindex",
+                    "description": "a nice autoindex witch will allow you to run a download site very easily, it also has plugins"
+                },
+                {
+                    "repo": "vimishor/dokuwiki-openshift-quickstart",
+                    "description": "Dokuwiki quickstart for RedHat's OpenShift",
+                    "homepage": "www.openshift.com"
+                },
+                {
+                    "repo": "petrepatrasc/ScrumManagerWeb",
+                    "description": "Cross platform open-source application for managing Scrum meetings"
+                },
+                {
+                    "repo": "avenirer/CodeIgniter-Rat",
+                    "description": "CodeIgniter logger library"
+                },
+                {
+                    "repo": "tzyganu/magento2-stock-filter"
+                },
+                {
+                    "repo": "scribu/wp-filter-plugins",
+                    "homepage": "http://wordpress.org/extend/plugins/filter-plugins/"
+                },
+                {
+                    "repo": "vlad-ghita/url_field",
+                    "description": "Specialized field for cool URLs in Symphony"
+                },
+                {
+                    "repo": "tzyganu/ProductRelationsImport",
+                    "description": "Magento Product relations import tool"
+                },
+                {
+                    "repo": "avenirer/CI-breadcrumb-library",
+                    "description": "Breadcrumb generating library for CodeIgniter",
+                    "homepage": "http://avenir.ro/codeigniter-tutorials/make-your-first-codeigniter-library-a-breadcrumb-creator/"
+                },
+                {
+                    "repo": "ionutvmi/wap_phpmyadmin",
+                    "description": "wap phpMyAdmin is a free software tool written in PHP, intended to handle the administration of MySQL over the World Wide Web from your mobile phone."
+                },
+                {
+                    "repo": "scribu/wp-comment-autogrow",
+                    "homepage": "http://wordpress.org/extend/plugins/comment-autogrow/"
+                },
+                {
+                    "repo": "AndreiAvadanei/SYDO",
+                    "description": "SYDO aims to protect your data that is stored in SQL Databases with a built-in interface for SQL functions (for now MySQL), that helps you to store and manage your data in a safer manner.  "
+                },
+                {
+                    "repo": "vlad-ghita/multilingual_url_field",
+                    "description": "Multilingual version of URL field for Symphony CMS"
+                },
+                {
+                    "repo": "vlad-ghita/lang_romanian",
+                    "description": "Romanian Translation for Symphony 2.x"
+                },
+                {
+                    "repo": "vlad-ghita/entry_nav",
+                    "description": "Fast navigation between entries in a section for Symphony CMS"
+                },
+                {
+                    "repo": "vlad-ghita/symphony-resources",
+                    "description": "A Symhpony install bundling the Resources facilities."
+                },
+                {
+                    "repo": "vlad-ghita/multilingual_entry_url",
+                    "description": "Multilingual version of Entry URL field",
+                    "homepage": "http://www.xanderadvertising.com"
+                },
+                {
+                    "repo": "cosmin-harangus/ZeBaseApp",
+                    "description": "Contains a slightly more organized structure of a Zend Framework 2 Application along with most(if not all) ZeModules incorporated",
+                    "homepage": "http://www.zendexperts.com/"
+                },
+                {
+                    "repo": "lucianmarin/wp-andrea",
+                    "description": "Andrea, a blue WP theme designed by me.",
+                    "homepage": "http://lucianmarin.com/page/themes/"
+                },
+                {
+                    "repo": "lucianmarin/wp-journalist",
+                    "description": "The Journalist 1.9.9.9"
+                },
+                {
+                    "repo": "vlad-ghita/duration_field",
+                    "description": "Duration field for Symphony CMS."
+                },
+                {
+                    "repo": "avenirer/Tusker",
+                    "description": "This is a simple task manager developed using CodeIgniter 3.x"
+                },
+                {
+                    "repo": "palcu/vms",
+                    "description": "Volunteer Management System",
+                    "homepage": "http://voluntari.cicvalcea.ro/"
+                },
+                {
+                    "repo": "scribu/wp-filter-email-notifications",
+                    "homepage": "http://wordpress.org/extend/plugins/filter-email-notifications/"
+                },
+                {
+                    "repo": "crlcu/scheduler",
+                    "description": "Manage cron jobs from a web interface",
+                    "homepage": "http://app.tasks-scheduler.com/"
+                }
+            ]
+        },
+        {
+            "name": "Python",
+            "projects": [
+                {
+                    "repo": "ionelmc/django-redisboard",
+                    "description": "Redis monitoring and inspection tool in django admin.",
+                    "homepage": "https://pypi.python.org/pypi/django-redisboard"
+                },
+                {
+                    "repo": "ionelmc/cookiecutter-pylibrary",
+                    "description": "Enhanced cookiecutter template for Python libraries."
+                },
+                {
+                    "repo": "ionelmc/python-hunter",
+                    "description": "Hunter is a flexible code tracing toolkit. "
+                },
+                {
+                    "repo": "ionelmc/python-manhole",
+                    "description": "Debugging manhole for python applications.",
+                    "homepage": "https://pypi.python.org/pypi/manhole"
+                },
+                {
+                    "repo": "ionelmc/django-prefetch",
+                    "description": "Generic model related data prefetch framework for Django.",
+                    "homepage": "https://pypi.python.org/pypi/django-prefetch"
+                },
+                {
+                    "repo": "ionelmc/pytest-benchmark",
+                    "description": "py.test fixture for benchmarking code"
+                },
+                {
+                    "repo": "ionelmc/python-fields",
+                    "description": "A totally different take on container boilerplate."
+                },
+                {
+                    "repo": "ionelmc/python-redis-lock",
+                    "description": "Lock context manager implemented via redis SET NX EX and BLPOP.",
+                    "homepage": "https://pypi.python.org/pypi/python-redis-lock"
+                },
+                {
+                    "repo": "danielhrisca/asammdf",
+                    "description": "Fast Python parser and editor for MDF and MF4 files",
+                    "homepage": "https://pypi.org/project/asammdf"
+                },
+                {
+                    "repo": "ionelmc/django-monkey-team",
+                    "description": "Django middleware and userscript that displays debug tracebacks on production sites (where you would have DEBUG = False) only to developers.",
+                    "homepage": "https://pypi.python.org/pypi/django-monkey-team"
+                },
+                {
+                    "repo": "viorels/mtgox-trader",
+                    "description": "BitCoin MTGox trading library"
+                },
+                {
+                    "repo": "ionelmc/python-aspectlib",
+                    "description": "An aspect-oriented programming, monkey-patch and decorators library. It is useful when changing behavior in existing code is desired. It includes tools for debugging and testing: simple mock/record and a complete capture/replay framework."
+                },
+                {
+                    "repo": "LucianU/bud",
+                    "description": "A Django project template with automation"
+                },
+                {
+                    "repo": "ionelmc/django-admin-customizer",
+                    "description": "Django admin customizing interface",
+                    "homepage": "https://pypi.python.org/pypi/django-admin-customizer"
+                },
+                {
+                    "repo": "ionelmc/python-remote-pdb",
+                    "description": "Remote vanilla PDB (over TCP sockets)."
+                },
+                {
+                    "repo": "LucianU/django-startproject",
+                    "description": "No longer maintained. Instead, try https://github.com/LucianU/bud, which uses Vagrant + Ansible to automate a lot more things."
+                },
+                {
+                    "repo": "ionelmc/projectskel",
+                    "description": "Project skeleton for python 2.7 projects with fabric and virtualenv. It's intended for django projects but can be customized for other types of projects."
+                },
+                {
+                    "repo": "ionelmc/python-lazy-object-proxy",
+                    "description": "A fast and thorough lazy object proxy."
+                },
+                {
+                    "repo": "mgax/SpaghettiFS",
+                    "description": "Git-backed FUSE filesystem"
+                },
+                {
+                    "repo": "ionelmc/python-tblib",
+                    "description": "Traceback fiddling library. Allows you to pickle tracebacks."
+                },
+                {
+                    "repo": "ionelmc/django-uwsgi-cache",
+                    "description": "uWSGI Django cache backend.",
+                    "homepage": "https://pypi.python.org/pypi/django-uwsgi-cache"
+                },
+                {
+                    "repo": "ionelmc/python-nameless",
+                    "description": "Sample project. Use https://github.com/ionelmc/cookiecutter-… to make your own project."
+                },
+                {
+                    "repo": "ionelmc/django-admin-utils",
+                    "description": "Utility code for easier django admin development",
+                    "homepage": "https://pypi.python.org/pypi/django-admin-utils"
+                },
+                {
+                    "repo": "mgax/tinymail",
+                    "description": "IMAP mail client for the Mac"
+                },
+                {
+                    "repo": "ionelmc/nose-htmloutput"
+                },
+                {
+                    "repo": "ionelmc/nose-timelimit",
+                    "description": "Nose plugin that allows you automatically skip tests that are too slow.",
+                    "homepage": "https://pypi.python.org/pypi/nose-timelimit"
+                },
+                {
+                    "repo": "ionelmc/cookiecutter-pylibrary-minimal",
+                    "description": "This has been merged into https://github.com/ionelmc/cookiecutter-… - use that instead!"
+                },
+                {
+                    "repo": "mgax/MagicFolder",
+                    "homepage": "http://pypi.python.org/pypi/MagicFolder"
+                },
+                {
+                    "repo": "mgax/PyKit",
+                    "description": "Python GUI on Mac using WebKit"
+                },
+                {
+                    "repo": "mgax/airship",
+                    "homepage": "https://sarge-deployer.readthedocs.org/"
+                },
+                {
+                    "repo": "ibz/glot",
+                    "description": "generate svg maps, kml, speed and elevation profiles from gpx or columbus v-900 csv files"
+                },
+                {
+                    "repo": "ionelmc/python-holdup"
+                },
+                {
+                    "repo": "alexcoman/labs"
+                },
+                {
+                    "repo": "ionelmc/django-easyfilters",
+                    "description": "Fork of https://bitbucket.org/evildmp/django-eas…"
+                },
+                {
+                    "repo": "mgax/kv",
+                    "description": "Simple key-value store backed by sqlite"
+                },
+                {
+                    "repo": "mihneagiurgea/fuxia",
+                    "description": "Distributed Sudoku Generator"
+                },
+                {
+                    "repo": "ionelmc/python-signalfd",
+                    "description": "CFFI bindings for signalfd."
+                },
+                {
+                    "repo": "ionelmc/python-mongoql-conv",
+                    "description": "Library to convert those MongoDB queries to something else, like a python expresion, a function or a django query (Q) object tree"
+                },
+                {
+                    "repo": "ionelmc/django-secdownload-storage",
+                    "description": "Django storage backend that can be used to serve files via lighttpd's mod_secdownload module.",
+                    "homepage": "https://pypi.python.org/pypi/django-secdownload-storage"
+                },
+                {
+                    "repo": "ionelmc/django-customfields",
+                    "description": "Couple of custom model fields for django: CachedManyToManyField and InheritedField",
+                    "homepage": "https://pypi.python.org/pypi/django-customfields"
+                },
+                {
+                    "repo": "mgax/djangodash"
+                },
+                {
+                    "repo": "mgax/dexonline-scrabble",
+                    "description": "DEXonline dicționar de scrabble",
+                    "homepage": "scrabble.grep.ro"
+                },
+                {
+                    "repo": "mgax/civic-site",
+                    "description": "code that powers civic.grep.ro"
+                },
+                {
+                    "repo": "mgax/mkfacturi",
+                    "description": "Invoice generator"
+                },
+                {
+                    "repo": "mihneagiurgea/pysandbox",
+                    "description": "Personal python coding sandbox"
+                },
+                {
+                    "repo": "madalinoprea/ro.moprea.vplay",
+                    "description": "Boxee app for vplay.ro",
+                    "homepage": "http://moprea.ro/2011/11/29/vplay-app-for-boxee-box"
+                },
+                {
+                    "repo": "cmin764/xhosts",
+                    "description": "Hosts file editor with web support"
+                },
+                {
+                    "repo": "alexei/django-template-extensions",
+                    "description": "Additional Django template tags and filters"
+                },
+                {
+                    "repo": "alexei/backdrop",
+                    "description": "Configuration system for Python"
+                },
+                {
+                    "repo": "ionelmc/django-badbrowser",
+                    "description": "Browser detection (including browser upgrade notices) for Django",
+                    "homepage": "https://pypi.python.org/pypi/django-badbrowser"
+                },
+                {
+                    "repo": "alexef/packagekit-python-console",
+                    "description": "Example source code using PackageKit GI gobject-introspection from Python "
+                },
+                {
+                    "repo": "madalinoprea/django-rest-tutorial",
+                    "description": "Tutorial to present REST Api implementation in Django ith Django Pistons",
+                    "homepage": "http://moprea.ro"
+                },
+                {
+                    "repo": "mgax/hoover",
+                    "homepage": "https://hoover.grep.ro"
+                },
+                {
+                    "repo": "ibz/liberatio",
+                    "description": "liberate data from various services: flickr, gowalla, instagram, last.fm, path, twitpic, twitter"
+                },
+                {
+                    "repo": "alexef/Wouso-Facebook-Integration"
+                },
+                {
+                    "repo": "mgax/cs4hs-pygame"
+                },
+                {
+                    "repo": "mgax/minitwitter"
+                },
+                {
+                    "repo": "mgax/agripay",
+                    "homepage": "http://agripay.gerty.grep.ro/"
+                },
+                {
+                    "repo": "dinuand/SensiPy"
+                },
+                {
+                    "repo": "mgax/beancount",
+                    "description": "An implementation of the Ledger data architecture in Python, by Martin Blais",
+                    "homepage": "http://furius.ca/beancount/"
+                },
+                {
+                    "repo": "ibz/zhtools",
+                    "description": "Chinese language related tools"
+                },
+                {
+                    "repo": "mgax/MentionGraphs",
+                    "description": "uberVU hack day project - graph of mentions"
+                },
+                {
+                    "repo": "cmin764/coliw",
+                    "description": "Brings CLI to web by executing high level mash-up commands for common services."
+                },
+                {
+                    "repo": "avoinea/naaya.openmeetings",
+                    "description": "Open meetings for naaya"
+                },
+                {
+                    "repo": "ionelmc/pylint-fields",
+                    "description": "Pylint plugin for python-fields"
+                },
+                {
+                    "repo": "ionelmc/python-su"
+                },
+                {
+                    "repo": "mgax/hgPatcher",
+                    "description": "Repackaging of Mercurial's patch code"
+                }
+            ]
+        },
+        {
+            "name": "Ruby",
+            "projects": [
+                {
+                    "repo": "vitalie/webshot",
+                    "description": "Captures a web page as a screenshot."
+                },
+                {
+                    "repo": "ihoka/viewtastic",
+                    "description": "Presenter plugin for Ruby on Rails"
+                },
+                {
+                    "repo": "viseztrance/rails-sitemap",
+                    "description": "A simple ruby on rails sitemap generator"
+                },
+                {
+                    "repo": "andreimaxim/guard-unicorn",
+                    "description": "Guard::Unicorn automatically restarts the Unicorn server using Guard."
+                },
+                {
+                    "repo": "ducknorris/rack-env-notifier",
+                    "description": "Middleware that displays a custom notification for every html page. Designed to work both in production and in development.",
+                    "homepage": "http://ducknorris.github.io/rack-env-notifier"
+                },
+                {
+                    "repo": "maria/foregit",
+                    "description": "An interface between Foreman and Git"
+                },
+                {
+                    "repo": "mess110/ki",
+                    "description": "Tiny REST JSON ORM framework"
+                },
+                {
+                    "repo": "viseztrance/website_screenshot",
+                    "description": "Takes screenshots of websites"
+                },
+                {
+                    "repo": "shuriu/nrb",
+                    "description": "Ninja Ruby scripts with easy persistence for your experimenting needs."
+                },
+                {
+                    "repo": "cristianbica/rails-bootstrap-boilerplate",
+                    "description": "Template rails app with bootstrap, devise, cancan"
+                },
+                {
+                    "repo": "viseztrance/website_screenshot_service"
+                },
+                {
+                    "repo": "ihoka/friendly-attributes",
+                    "description": "Extend your ActiveRecord models with attributes dynamically, without any schema migrations.",
+                    "homepage": "http://github.com/ihoka/friendly-attributes"
+                },
+                {
+                    "repo": "mtarnovan/romanianvalidators",
+                    "description": "Collection of validations for Cod Numeric Personal (CNP), Cod de identificare fiscală (CIF) and IBAN (only Romanian format, as published by Romanian National Bank"
+                },
+                {
+                    "repo": "TBD/motion-sparkinspector",
+                    "description": "Use SparkInspector in RubyMotion apps"
+                },
+                {
+                    "repo": "icebreaker/rbGLox",
+                    "description": "ruby-opengl and ruby-glfw wrapper suitable for rapid prototyping"
+                },
+                {
+                    "repo": "zmack/ruby-things",
+                    "description": "Random ruby things"
+                },
+                {
+                    "repo": "TBD/smarty",
+                    "description": "info noise sweeper"
+                },
+                {
+                    "repo": "ihoka/encoding-dot-com",
+                    "description": "Ruby library to wrap the Encoding.com API"
+                },
+                {
+                    "repo": "shuriu/basher",
+                    "description": "Small CLI text game that tests your typing speed."
+                },
+                {
+                    "repo": "TBD/alfred-extensions",
+                    "description": "TBD's Alfred App Extensions",
+                    "homepage": "http://plugins.ro"
+                },
+                {
+                    "repo": "mtarnovan/geocode_service",
+                    "description": "Provides a minimalistic web service to map IPs to countries"
+                },
+                {
+                    "repo": "cristianbica/active_job-query",
+                    "description": "ActiveJob Query API"
+                },
+                {
+                    "repo": "arielpontes/xbuddies",
+                    "description": "First xbuddies Rails app attempt"
+                },
+                {
+                    "repo": "viseztrance/facebook_light"
+                },
+                {
+                    "repo": "chalmagean/git_feature",
+                    "description": "Converts an issue title or ticket number to a pipeable branch name"
+                },
+                {
+                    "repo": "avo-hq/avo",
+                    "description": "Admin panel Rails framework that saves your time",
+                    "homepage": "https://avohq.io/"
+                }
+            ]
+        },
+        {
+            "name": "Rust",
+            "projects": [
+                {
+                    "repo": "zakkor/ricem",
+                    "description": "A lightweight, automatic Linux dotfile manager"
+                },
+                {
+                    "repo": "zakkor/rust-sfml-rocket",
+                    "description": "Rocket is a little game written in Rust, using the Rust-SFML library"
+                }
+            ]
+        },
+        {
+            "name": "Scala",
+            "projects": [
+                {
+                    "repo": "emaorhian/hdfs-tachyon-file-browser"
+                }
+            ]
+        },
+        {
+            "name": "Shell",
+            "projects": [
+                {
+                    "repo": "imq/linuximq",
+                    "description": "Pseudo-driver for the intermediate queue device."
+                },
+                {
+                    "repo": "noxtras/bashserver",
+                    "description": "Bash web server with the use of netcat. It supports file downloads, it servers static html, PHP, Python and binary files with arguments (GET). It checks for 404 errors and it keeps a server log."
+                },
+                {
+                    "repo": "iugamarian/raspberrypisetup",
+                    "description": "Setup scripts to personalize Raspbian and Arch for my needs"
+                }
+            ]
+        },
+        {
+            "name": "Swift",
+            "projects": [
+                {
+                    "repo": "alexbumbu/ABDataSourceController",
+                    "description": "Simple Objective-C and Swift implementation for getting rid of your UITableView & UICollectionView delegate and data source code from your UIViewController and share it between UIViewControllers."
+                }
+            ]
+        },
+        {
+            "name": "TeX",
+            "projects": [
+                {
+                    "repo": "nlp-unibuc/nlp-unibuc-website",
+                    "description": "Source code for generating our static website."
+                }
+            ]
+        },
+        {
+            "name": "VimL",
+            "projects": [
+                {
+                    "repo": "Bogdanp/browser-connect.vim",
+                    "description": "Live browser interaction for VIM."
+                },
+                {
+                    "repo": "mihaifm/vimpanel",
+                    "description": "A modern side panel for Vim"
+                },
+                {
+                    "repo": "mihaifm/bufstop",
+                    "description": "Fast and efficient buffer switching for Vim"
+                },
+                {
+                    "repo": "Bogdanp/rbrepl.vim",
+                    "description": "VIM plugin that allows you to run a Ruby REPL inside a VIM buffer."
+                },
+                {
+                    "repo": "Bogdanp/quicksilver.vim",
+                    "description": "Quicksilver is a VIM plugin whose purpose is to quicken the process of opening files from inside VIM."
+                },
+                {
+                    "repo": "Bogdanp/pyrepl.vim",
+                    "description": "VIM plugin that provides a way to run a Python REPL inside a VIM buffer.",
+                    "homepage": "http://bogdanp.github.com/pyrepl.vim/"
+                },
+                {
+                    "repo": "talek/obvious-resize",
+                    "description": "A plugin for easy resizing of Vim windows."
+                },
+                {
+                    "repo": "catalinciurea/perl-nextmethod",
+                    "description": "Vim plugin which offers [m, [M, ]m and ]M mappings for perl"
+                },
+                {
+                    "repo": "saintandy/dotfiles",
+                    "description": "My dotfiles for mac"
+                },
+                {
+                    "repo": "printesoi/dotfiles",
+                    "description": "My personal dotfiles"
+                },
+                {
+                    "repo": "mihaifm/bck",
+                    "description": "Enhanced searching for Vim"
+                }
+            ]
+        },
+        {
+            "name": "AutoHotkey",
+            "projects": [
+                {
+                    "repo": "chipco/map-maker-shapes",
+                    "description": "AutoHotKey script designed to automate adding building shapes on Google Map Maker"
+                }
+            ]
+        },
+        {
+            "name": "D",
+            "projects": [
+                {
+                    "repo": "gedaiu/DSWS",
+                    "description": "A WebServer written in D2"
+                },
+                {
+                    "repo": "gedaiu/crate.d",
+                    "description": "a D MVC framework"
+                },
+                {
+                    "repo": "gedaiu/vibe.dav",
+                    "description": "A library that adds DAV support to vibe.d"
+                },
+                {
+                    "repo": "TiberiuGal/memcached4d",
+                    "description": "memcached client for the d programming language"
+                }
+            ]
+        },
+        {
+            "name": "Language agnostic",
+            "projects": [
+                {
+                    "repo": "vxern/romanian",
+                    "description": "A comprehensive list of resources to learn the Romanian language"
+                },
+                {
+                    "repo": "vimishor/cnp-spec",
+                    "description": "Personal Identification Number (C.N.P.) Specification"
+                }
+            ]
+        }
+    ]
+}
