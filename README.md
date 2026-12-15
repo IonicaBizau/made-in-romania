@@ -759,7 +759,6 @@ Projects owned by Romanian organizations: 2 projects by 2 organizations.
 | ------- | ---- | -------- | ----------- | --- |
 | <img src="https://img.shields.io/github/stars/avo-hq/avo?color=black&label=%20"> | [@avo-hq](https://github.com/avo-hq)/[**avo**](https://github.com/avo-hq/avo) | Ruby | Admin panel Rails framework that saves your time | [:arrow_upper_right:](https://avohq.io/) |
 | <img src="https://img.shields.io/github/stars/nlp-unibuc/nlp-unibuc-website?color=black&label=%20"> | [@nlp-unibuc](https://github.com/nlp-unibuc)/[**nlp-unibuc-website**](https://github.com/nlp-unibuc/nlp-unibuc-website) | TeX | Source code for generating our static website. |  |
-
 ## :memo: Documentation
 
 ### `anchor(name)` <sup><small><kbd>function</kbd></small></sup>
