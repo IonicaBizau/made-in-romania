@@ -2007,6 +2007,11 @@
                 {
                     "repo": "mgax/hgPatcher",
                     "description": "Repackaging of Mercurial's patch code"
+                },
+                {
+                    "repo": "leadgenro/caen-romania",
+                    "description": "CAEN Rev.2 ↔ Rev.3 crosswalk and RO/EN titles for Romania's activity classification (CSV/JSON + Python/JS)",
+                    "homepage": "https://leadgen.adrianhomelab.com/verificare-caen-rev3"
                 }
             ]
         },

@@ -12,7 +12,7 @@
     "projects"
   ],
   "license": "MIT",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "main": "lib/index.js",
   "scripts": {
     "test": "node --test test/",
@@ -82,7 +82,7 @@
           "[Objective-C](#objective-c) (23 projects by 11 developers)",
           "[Perl](#perl) (19 projects by 4 developers)",
           "[PHP](#php) (76 projects by 19 developers)",
-          "[Python](#python) (67 projects by 14 developers)",
+          "[Python](#python) (68 projects by 15 developers)",
           "[Ruby](#ruby) (25 projects by 15 developers)",
           "[Rust](#rust) (2 projects by 1 developer)",
           "[Scala](#scala) (1 project by 1 developer)",
@@ -2718,7 +2718,7 @@
         "h3": "<a name=\"python\"></a> Python"
       },
       {
-        "p": "67 projects by 14 developers"
+        "p": "68 projects by 15 developers"
       },
       {
         "table": {
@@ -3130,6 +3130,12 @@
               "[@mgax](https://github.com/mgax)/[**hgPatcher**](https://github.com/mgax/hgPatcher)",
               "Repackaging of Mercurial's patch code",
               ""
+            ],
+            [
+              "<img src=\"https://img.shields.io/github/stars/leadgenro/caen-romania?color=black&label=%20\">",
+              "[@leadgenro](https://github.com/leadgenro)/[**caen-romania**](https://github.com/leadgenro/caen-romania)",
+              "CAEN Rev.2 ↔ Rev.3 crosswalk and RO/EN titles for Romania's activity classification (CSV/JSON + Python/JS)",
+              "[:arrow_upper_right:](https://leadgen.adrianhomelab.com/verificare-caen-rev3)"
             ]
           ]
         }

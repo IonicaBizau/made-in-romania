@@ -26,7 +26,7 @@
  - [Objective-C](#objective-c) (23 projects by 11 developers)
  - [Perl](#perl) (19 projects by 4 developers)
  - [PHP](#php) (76 projects by 19 developers)
- - [Python](#python) (67 projects by 14 developers)
+ - [Python](#python) (68 projects by 15 developers)
  - [Ruby](#ruby) (25 projects by 15 developers)
  - [Rust](#rust) (2 projects by 1 developer)
  - [Scala](#scala) (1 project by 1 developer)
@@ -555,7 +555,7 @@ Want to add a project? Add it in [`data/projects.json`](/data/projects.json) (th
 ### <a name="python"></a> Python
 
 
-67 projects by 14 developers
+68 projects by 15 developers
 
 | :star2: | Name | Description | 🌍  |
 | ------- | ---- | ----------- | --- |
@@ -626,6 +626,7 @@ Want to add a project? Add it in [`data/projects.json`](/data/projects.json) (th
 | <img src="https://img.shields.io/github/stars/ionelmc/pylint-fields?color=black&label=%20"> | [@ionelmc](https://github.com/ionelmc)/[**pylint-fields**](https://github.com/ionelmc/pylint-fields) | Pylint plugin for python-fields |  |
 | <img src="https://img.shields.io/github/stars/ionelmc/python-su?color=black&label=%20"> | [@ionelmc](https://github.com/ionelmc)/[**python-su**](https://github.com/ionelmc/python-su) |  |  |
 | <img src="https://img.shields.io/github/stars/mgax/hgPatcher?color=black&label=%20"> | [@mgax](https://github.com/mgax)/[**hgPatcher**](https://github.com/mgax/hgPatcher) | Repackaging of Mercurial's patch code |  |
+| <img src="https://img.shields.io/github/stars/leadgenro/caen-romania?color=black&label=%20"> | [@leadgenro](https://github.com/leadgenro)/[**caen-romania**](https://github.com/leadgenro/caen-romania) | CAEN Rev.2 ↔ Rev.3 crosswalk and RO/EN titles for Romania's activity classification (CSV/JSON + Python/JS) | [:arrow_upper_right:](https://leadgen.adrianhomelab.com/verificare-caen-rev3) |
 
 ### <a name="ruby"></a> Ruby
 
@@ -758,6 +759,7 @@ Projects owned by Romanian organizations: 2 projects by 2 organizations.
 | ------- | ---- | -------- | ----------- | --- |
 | <img src="https://img.shields.io/github/stars/avo-hq/avo?color=black&label=%20"> | [@avo-hq](https://github.com/avo-hq)/[**avo**](https://github.com/avo-hq/avo) | Ruby | Admin panel Rails framework that saves your time | [:arrow_upper_right:](https://avohq.io/) |
 | <img src="https://img.shields.io/github/stars/nlp-unibuc/nlp-unibuc-website?color=black&label=%20"> | [@nlp-unibuc](https://github.com/nlp-unibuc)/[**nlp-unibuc-website**](https://github.com/nlp-unibuc/nlp-unibuc-website) | TeX | Source code for generating our static website. |  |
+
 ## :memo: Documentation
 
 ### `anchor(name)` <sup><small><kbd>function</kbd></small></sup>
